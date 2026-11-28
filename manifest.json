@@ -1,0 +1,19 @@
+{
+  "name": "Keepsake Gallery",
+  "short_name": "Keepsake",
+  "description": "Minimalist archival photo gallery with vibe collections, flexible grid density, and 1-tap suggested edits.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF9F6",
+  "theme_color": "#FAF9F6",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
